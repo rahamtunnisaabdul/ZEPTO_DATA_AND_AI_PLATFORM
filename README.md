@@ -1,10 +1,62 @@
-# Zepto Support Assistant
+# Zepto DATA AND AI PLATFORM
 
-## 1. Overview
+## Project Overview
 
-The Zepto Support Assistant is a Retrieval-Augmented Generation (RAG) application that answers customer questions using Zepto policy documents.
+This project demonstrates an end-to-end data and AI application workflow, covering data collection, preprocessing, exploratory data analysis, machine learning, semantic document retrieval, and REST API development. It is organized into three modules, each addressing a different stage of practical data and application development.
+
+### Module 1: Data Collection and Preprocessing
+
+**Objective:** Build a structured dataset from publicly available book information through web scraping and data preprocessing.
+
+- Collected book information from the Books to Scrape website using Python, Requests, and BeautifulSoup.
+- Extracted attributes including book title, category, price, rating, and availability.
+- Processed and standardized the collected data using Pandas and NumPy.
+- Converted textual ratings into numerical values, standardized availability fields, and converted GBP prices into INR using a fixed exchange rate.
+- Organized the processed data into a structured format for downstream analysis.
+
+**Technologies:** Python, Requests, BeautifulSoup, Pandas, NumPy.
+
+### Module 2: Exploratory Data Analysis and Machine Learning
+
+**Objective:** Analyze the Titanic dataset, identify patterns influencing passenger survival, and develop predictive models.
+
+- Performed data cleaning, missing-value analysis, statistical analysis, and outlier detection.
+- Explored relationships between passenger characteristics, class, gender, and survival outcomes using data visualization and correlation analysis.
+- Developed and evaluated Logistic Regression, Decision Tree, and Random Forest classification models.
+- Applied SMOTE to address class imbalance and compared model performance using precision, recall, F1-score, accuracy, and ROC-AUC.
+- Used GridSearchCV for Random Forest hyperparameter tuning.
+- Achieved a best classification accuracy of approximately 81% and an F1-score of 75% with the Random Forest + SMOTE experiment.
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SMOTE, GridSearchCV.
+
+### Module 3: Policy-Based AI Support Assistant
+
+
+**Objective:** The Zepto Support Assistant is a Retrieval-Augmented Generation (RAG) application that answers customer questions using Zepto policy documents.
 
 It uses locally generated embeddings, ChromaDB for vector storage and retrieval, LangGraph for workflow orchestration, and FastAPI for exposing the application as an API.
+
+
+### Engineering Practices and Tools
+
+- **Development:** Google Colab, Jupyter Notebook, VS Code.
+- **Version Control:** Git and GitHub.
+- **API Development and Validation:** FastAPI and Swagger UI.
+- **Containerization:** Docker.
+- **Testing and Observability:** Automated API tests and application logging.
+
+
+- Designed a policy-based retrieval workflow to handle support queries using relevant policy documents.
+- Processed policy content into embeddings using Sentence Transformers and stored the vector representations in ChromaDB.
+- Implemented top-3 semantic retrieval to identify relevant policy information for incoming queries.
+- Used LangGraph to organize the query-processing and response-handling workflow.
+- Integrated the application with FastAPI through a `/ask` REST endpoint and validated API interactions using Swagger UI.
+- Implemented five automated API tests and incorporated application logging.
+- Prepared and verified Docker configuration to support reproducible application execution.
+
+**Important implementation detail:** The default application operates in deterministic mock mode. It demonstrates semantic retrieval, policy-grounded response handling, and API integration, but does not currently use a configured real LLM provider for generative answer production. The mock-mode confidence value is hardcoded to `1.0` and should not be interpreted as a measured retrieval or answer-quality score.
+
+
 
 The application supports two types of questions:
 
