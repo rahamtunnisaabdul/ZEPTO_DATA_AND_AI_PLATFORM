@@ -1,0 +1,3 @@
+Order Tracking Policy
+
+Customers can track orders through the Track Order screen in the Zepto application. A live map is available from the Packed status until delivery. Estimated delivery times are updated as the order progresses. If there is no tracking movement for more than 20 minutes past the original estimated delivery time, customers should contact support.

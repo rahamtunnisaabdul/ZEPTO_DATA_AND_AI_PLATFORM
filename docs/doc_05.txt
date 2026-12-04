@@ -1,0 +1,3 @@
+Order Cancellation Policy
+
+Orders can be cancelled free of charge before their status changes to Packed. This is typically possible within the first 2 minutes after placing an order. Once an order is Packed, cancellation is not available. If an issue occurs on Zepto's side, the order is automatically cancelled and fully refunded.

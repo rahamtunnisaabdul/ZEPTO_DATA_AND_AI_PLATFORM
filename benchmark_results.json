@@ -1,0 +1,695 @@
+{
+    "total_questions": 40,
+    "top_k": 3,
+    "vector_search": {
+        "hits": 40,
+        "hit_rate_at_3": 100.0,
+        "average_latency_ms": 17.65
+    },
+    "keyword_baseline": {
+        "hits": 39,
+        "hit_rate_at_3": 97.5
+    },
+    "question_results": [
+        {
+            "question": "How long does standard Zepto delivery usually take?",
+            "expected_source": "doc_01.txt",
+            "vector_top3": [
+                "doc_01.txt",
+                "doc_08.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_01.txt",
+                "doc_03.txt",
+                "doc_04.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 179.51
+        },
+        {
+            "question": "Is delivery free for an order worth INR 200?",
+            "expected_source": "doc_01.txt",
+            "vector_top3": [
+                "doc_01.txt",
+                "doc_01.txt",
+                "doc_07.txt"
+            ],
+            "keyword_top3": [
+                "doc_01.txt",
+                "doc_04.txt",
+                "doc_05.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.14
+        },
+        {
+            "question": "What delivery charge applies to orders below INR 149?",
+            "expected_source": "doc_01.txt",
+            "vector_top3": [
+                "doc_01.txt",
+                "doc_01.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_01.txt",
+                "doc_03.txt",
+                "doc_04.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.88
+        },
+        {
+            "question": "How much extra do I pay for priority delivery?",
+            "expected_source": "doc_01.txt",
+            "vector_top3": [
+                "doc_01.txt",
+                "doc_01.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_01.txt",
+                "doc_03.txt",
+                "doc_04.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.56
+        },
+        {
+            "question": "Does Zepto deliver to every pincode in India?",
+            "expected_source": "doc_01.txt",
+            "vector_top3": [
+                "doc_04.txt",
+                "doc_01.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_08.txt",
+                "doc_06.txt",
+                "doc_03.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": false,
+            "vector_latency_ms": 12.47
+        },
+        {
+            "question": "How much time do I have to return perishable products?",
+            "expected_source": "doc_02.txt",
+            "vector_top3": [
+                "doc_02.txt",
+                "doc_02.txt",
+                "doc_04.txt"
+            ],
+            "keyword_top3": [
+                "doc_02.txt",
+                "doc_08.txt",
+                "doc_04.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.13
+        },
+        {
+            "question": "Can I return an unopened non-perishable item after five days?",
+            "expected_source": "doc_02.txt",
+            "vector_top3": [
+                "doc_02.txt",
+                "doc_02.txt",
+                "doc_06.txt"
+            ],
+            "keyword_top3": [
+                "doc_02.txt",
+                "doc_08.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.54
+        },
+        {
+            "question": "How long does a refund to the original payment method take?",
+            "expected_source": "doc_02.txt",
+            "vector_top3": [
+                "doc_02.txt",
+                "doc_06.txt",
+                "doc_02.txt"
+            ],
+            "keyword_top3": [
+                "doc_02.txt",
+                "doc_06.txt",
+                "doc_07.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 11.44
+        },
+        {
+            "question": "Can I return opened personal care products?",
+            "expected_source": "doc_02.txt",
+            "vector_top3": [
+                "doc_02.txt",
+                "doc_06.txt",
+                "doc_02.txt"
+            ],
+            "keyword_top3": [
+                "doc_02.txt",
+                "doc_08.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 10.91
+        },
+        {
+            "question": "Do customers have to pay for return pickup?",
+            "expected_source": "doc_02.txt",
+            "vector_top3": [
+                "doc_02.txt",
+                "doc_02.txt",
+                "doc_06.txt"
+            ],
+            "keyword_top3": [
+                "doc_02.txt",
+                "doc_04.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.5
+        },
+        {
+            "question": "Is Zepto Basic membership free?",
+            "expected_source": "doc_03.txt",
+            "vector_top3": [
+                "doc_03.txt",
+                "doc_03.txt",
+                "doc_08.txt"
+            ],
+            "keyword_top3": [
+                "doc_03.txt",
+                "doc_05.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 11.05
+        },
+        {
+            "question": "What is the monthly price of Zepto Pass?",
+            "expected_source": "doc_03.txt",
+            "vector_top3": [
+                "doc_03.txt",
+                "doc_03.txt",
+                "doc_01.txt"
+            ],
+            "keyword_top3": [
+                "doc_03.txt",
+                "doc_08.txt",
+                "doc_05.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.35
+        },
+        {
+            "question": "What benefits do I get with Zepto Pass?",
+            "expected_source": "doc_03.txt",
+            "vector_top3": [
+                "doc_03.txt",
+                "doc_03.txt",
+                "doc_04.txt"
+            ],
+            "keyword_top3": [
+                "doc_03.txt",
+                "doc_08.txt",
+                "doc_05.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 15.95
+        },
+        {
+            "question": "Does Pass+ provide free priority delivery and discounts?",
+            "expected_source": "doc_03.txt",
+            "vector_top3": [
+                "doc_03.txt",
+                "doc_03.txt",
+                "doc_01.txt"
+            ],
+            "keyword_top3": [
+                "doc_03.txt",
+                "doc_01.txt",
+                "doc_08.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.01
+        },
+        {
+            "question": "Can I cancel my membership and get a refund for the current billing period?",
+            "expected_source": "doc_03.txt",
+            "vector_top3": [
+                "doc_05.txt",
+                "doc_03.txt",
+                "doc_02.txt"
+            ],
+            "keyword_top3": [
+                "doc_03.txt",
+                "doc_06.txt",
+                "doc_02.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.17
+        },
+        {
+            "question": "Where can I see the live location of my Zepto order?",
+            "expected_source": "doc_04.txt",
+            "vector_top3": [
+                "doc_04.txt",
+                "doc_05.txt",
+                "doc_01.txt"
+            ],
+            "keyword_top3": [
+                "doc_05.txt",
+                "doc_04.txt",
+                "doc_01.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.95
+        },
+        {
+            "question": "At what order status does the live tracking map become available?",
+            "expected_source": "doc_04.txt",
+            "vector_top3": [
+                "doc_04.txt",
+                "doc_04.txt",
+                "doc_05.txt"
+            ],
+            "keyword_top3": [
+                "doc_04.txt",
+                "doc_05.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.98
+        },
+        {
+            "question": "Does the estimated delivery time get updated while my order is on its way?",
+            "expected_source": "doc_04.txt",
+            "vector_top3": [
+                "doc_04.txt",
+                "doc_01.txt",
+                "doc_04.txt"
+            ],
+            "keyword_top3": [
+                "doc_04.txt",
+                "doc_05.txt",
+                "doc_01.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.22
+        },
+        {
+            "question": "What should I do if my order tracking has not moved for over 20 minutes past the original ETA?",
+            "expected_source": "doc_04.txt",
+            "vector_top3": [
+                "doc_04.txt",
+                "doc_04.txt",
+                "doc_06.txt"
+            ],
+            "keyword_top3": [
+                "doc_04.txt",
+                "doc_05.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.58
+        },
+        {
+            "question": "Can I track my order using the Zepto application?",
+            "expected_source": "doc_04.txt",
+            "vector_top3": [
+                "doc_04.txt",
+                "doc_03.txt",
+                "doc_05.txt"
+            ],
+            "keyword_top3": [
+                "doc_04.txt",
+                "doc_05.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.36
+        },
+        {
+            "question": "Can I cancel my order without a fee before it is packed?",
+            "expected_source": "doc_05.txt",
+            "vector_top3": [
+                "doc_05.txt",
+                "doc_05.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_05.txt",
+                "doc_04.txt",
+                "doc_01.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.13
+        },
+        {
+            "question": "How soon after placing an order can I typically cancel it?",
+            "expected_source": "doc_05.txt",
+            "vector_top3": [
+                "doc_05.txt",
+                "doc_05.txt",
+                "doc_04.txt"
+            ],
+            "keyword_top3": [
+                "doc_05.txt",
+                "doc_04.txt",
+                "doc_01.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.51
+        },
+        {
+            "question": "Can I cancel an order after its status changes to Packed?",
+            "expected_source": "doc_05.txt",
+            "vector_top3": [
+                "doc_05.txt",
+                "doc_05.txt",
+                "doc_04.txt"
+            ],
+            "keyword_top3": [
+                "doc_05.txt",
+                "doc_04.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.43
+        },
+        {
+            "question": "What happens if Zepto has an issue and cannot fulfil my order?",
+            "expected_source": "doc_05.txt",
+            "vector_top3": [
+                "doc_05.txt",
+                "doc_06.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_05.txt",
+                "doc_04.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.11
+        },
+        {
+            "question": "Will I receive a full refund if Zepto automatically cancels my order?",
+            "expected_source": "doc_05.txt",
+            "vector_top3": [
+                "doc_05.txt",
+                "doc_03.txt",
+                "doc_06.txt"
+            ],
+            "keyword_top3": [
+                "doc_05.txt",
+                "doc_04.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.95
+        },
+        {
+            "question": "How soon must I report a damaged item?",
+            "expected_source": "doc_06.txt",
+            "vector_top3": [
+                "doc_06.txt",
+                "doc_06.txt",
+                "doc_04.txt"
+            ],
+            "keyword_top3": [
+                "doc_06.txt",
+                "doc_08.txt",
+                "doc_07.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.95
+        },
+        {
+            "question": "Where do I report missing items in the Zepto application?",
+            "expected_source": "doc_06.txt",
+            "vector_top3": [
+                "doc_06.txt",
+                "doc_04.txt",
+                "doc_05.txt"
+            ],
+            "keyword_top3": [
+                "doc_06.txt",
+                "doc_04.txt",
+                "doc_02.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.42
+        },
+        {
+            "question": "Can I get a replacement for an incorrect item?",
+            "expected_source": "doc_06.txt",
+            "vector_top3": [
+                "doc_06.txt",
+                "doc_06.txt",
+                "doc_02.txt"
+            ],
+            "keyword_top3": [
+                "doc_06.txt",
+                "doc_08.txt",
+                "doc_07.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.57
+        },
+        {
+            "question": "Do I need to return the original item to receive a refund?",
+            "expected_source": "doc_06.txt",
+            "vector_top3": [
+                "doc_06.txt",
+                "doc_02.txt",
+                "doc_02.txt"
+            ],
+            "keyword_top3": [
+                "doc_06.txt",
+                "doc_02.txt",
+                "doc_04.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 15.23
+        },
+        {
+            "question": "What proof is required for an order worth more than INR 1000?",
+            "expected_source": "doc_06.txt",
+            "vector_top3": [
+                "doc_07.txt",
+                "doc_06.txt",
+                "doc_05.txt"
+            ],
+            "keyword_top3": [
+                "doc_06.txt",
+                "doc_07.txt",
+                "doc_05.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.38
+        },
+        {
+            "question": "What gift card denominations does Zepto offer?",
+            "expected_source": "doc_07.txt",
+            "vector_top3": [
+                "doc_07.txt",
+                "doc_03.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_07.txt",
+                "doc_08.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.47
+        },
+        {
+            "question": "How are Zepto gift cards delivered to customers?",
+            "expected_source": "doc_07.txt",
+            "vector_top3": [
+                "doc_07.txt",
+                "doc_01.txt",
+                "doc_04.txt"
+            ],
+            "keyword_top3": [
+                "doc_07.txt",
+                "doc_04.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.03
+        },
+        {
+            "question": "How long is a Zepto gift card valid?",
+            "expected_source": "doc_07.txt",
+            "vector_top3": [
+                "doc_07.txt",
+                "doc_07.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_07.txt",
+                "doc_03.txt",
+                "doc_08.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.91
+        },
+        {
+            "question": "Can I use a gift card along with another payment method?",
+            "expected_source": "doc_07.txt",
+            "vector_top3": [
+                "doc_07.txt",
+                "doc_07.txt",
+                "doc_02.txt"
+            ],
+            "keyword_top3": [
+                "doc_07.txt",
+                "doc_02.txt",
+                "doc_06.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 13.97
+        },
+        {
+            "question": "Can I combine two Zepto gift cards for one purchase?",
+            "expected_source": "doc_07.txt",
+            "vector_top3": [
+                "doc_07.txt",
+                "doc_07.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_07.txt",
+                "doc_03.txt",
+                "doc_08.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 15.4
+        },
+        {
+            "question": "Is Zepto in-app customer support available throughout the day?",
+            "expected_source": "doc_08.txt",
+            "vector_top3": [
+                "doc_08.txt",
+                "doc_04.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_08.txt",
+                "doc_04.txt",
+                "doc_01.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 15.36
+        },
+        {
+            "question": "What is the average response time for in-app chat support?",
+            "expected_source": "doc_08.txt",
+            "vector_top3": [
+                "doc_08.txt",
+                "doc_04.txt",
+                "doc_01.txt"
+            ],
+            "keyword_top3": [
+                "doc_08.txt",
+                "doc_04.txt",
+                "doc_03.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.87
+        },
+        {
+            "question": "How long does Zepto take to respond to non-urgent email queries?",
+            "expected_source": "doc_08.txt",
+            "vector_top3": [
+                "doc_08.txt",
+                "doc_01.txt",
+                "doc_06.txt"
+            ],
+            "keyword_top3": [
+                "doc_08.txt",
+                "doc_06.txt",
+                "doc_07.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 14.13
+        },
+        {
+            "question": "Does Zepto provide customer support over the phone?",
+            "expected_source": "doc_08.txt",
+            "vector_top3": [
+                "doc_08.txt",
+                "doc_04.txt",
+                "doc_03.txt"
+            ],
+            "keyword_top3": [
+                "doc_08.txt",
+                "doc_06.txt",
+                "doc_04.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.83
+        },
+        {
+            "question": "Is Zepto chat support available on weekends?",
+            "expected_source": "doc_08.txt",
+            "vector_top3": [
+                "doc_08.txt",
+                "doc_03.txt",
+                "doc_01.txt"
+            ],
+            "keyword_top3": [
+                "doc_08.txt",
+                "doc_04.txt",
+                "doc_01.txt"
+            ],
+            "vector_hit": true,
+            "keyword_hit": true,
+            "vector_latency_ms": 12.82
+        }
+    ]
+}
